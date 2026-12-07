@@ -1,4 +1,10 @@
 # Changelog
+
+## Unreleased
+
+- Scaffold transferred into `chann-pay` with full git history; workflows and inherited automation intentionally excluded.
+- Repository references updated to `chann-pay-Stardial` across documentation and code.
+
 <!-- This report confirms the successful implementation of production-safe rendering and API sanitization to eliminate XSS vulnerabilities in the Split Naira platform. -->
 All notable changes to this project will be documented in this file.
 ..
