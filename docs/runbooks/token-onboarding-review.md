@@ -4,7 +4,7 @@
 Backend on-call validates API and listener behavior; the release approver owns
 the final go/no-go decision.
 
-This checklist covers adding a Stellar token contract to Stardial's global
+This checklist covers adding a Stellar token contract to chann-pay-Stardial's global
 allowlist. The contract's `allow_token` entry point requires the configured
 admin signature. The backend route `POST /splits/admin/allow-token` only builds
 an unsigned XDR; it does not custody a key or add the token by itself.

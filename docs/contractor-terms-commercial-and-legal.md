@@ -23,7 +23,7 @@ request adds it.
 | In scope            | The features, systems, environments, platforms, and repositories the work covers                                                               |
 | Out of scope        | Related work the contractor will not do (see the default exclusions below)                                                                     |
 | Assumptions         | Facts the plan depends on, such as access, inputs, third-party availability, and decision turnaround                                           |
-| Dependencies        | What Stardial or others must supply, and by when                                                                                               |
+| Dependencies        | What chann-pay-Stardial or others must supply, and by when                                                                                               |
 | Milestones          | Target dates for each deliverable and the budget attached to each                                                                              |
 
 Write acceptance criteria so that a reviewer can answer "yes" or "no". For
@@ -44,8 +44,8 @@ of scope:
   contractor did not write or change.
 - Data migration, content entry, translation, and user training.
 - Security audits, penetration tests, or formal verification by a third party.
-- Paid third-party licences, hosting, or API usage beyond what Stardial provides.
-- Rework caused by Stardial changing requirements after acceptance criteria are
+- Paid third-party licences, hosting, or API usage beyond what chann-pay-Stardial provides.
+- Rework caused by chann-pay-Stardial changing requirements after acceptance criteria are
   agreed. This is handled as a change request.
 
 ### 1.3 Assumptions and boundaries
@@ -75,8 +75,8 @@ that is not in the deliverables list does not count toward or against success.
   parties. The change request states the extra cost, effort, and date impact.
 - The contractor reports spend against budget at each milestone. If forecast
   spend reaches **80%** of the not-to-exceed amount, the contractor must notify
-  Stardial before continuing.
-- Stardial may pause or stop work at any milestone; payment is due only for work
+  chann-pay-Stardial before continuing.
+- chann-pay-Stardial may pause or stop work at any milestone; payment is due only for work
   accepted up to that point.
 - Once the not-to-exceed budget is reached, the contractor stops unless a new
   change request is approved. Unapproved overruns are not payable.
@@ -91,26 +91,26 @@ that is not in the deliverables list does not count toward or against success.
   Material the contractor proposes to include in a deliverable, its owner, the
   relevant deliverable, and its applicable licence and restrictions. It must
   also identify third-party and open-source materials and their licences.
-  Stardial's written approval is required before incorporating any such material
+  chann-pay-Stardial's written approval is required before incorporating any such material
   that is not already approved in the statement of work.
 - For each approved contractor-owned Background Material included in, or needed
   to use, maintain, modify, or distribute, a deliverable, the contractor grants
-  Stardial a worldwide, perpetual, irrevocable, royalty-free, non-exclusive,
+  chann-pay-Stardial a worldwide, perpetual, irrevocable, royalty-free, non-exclusive,
   transferable, and sublicensable licence to use, reproduce, modify, maintain,
   distribute, display, perform, and otherwise exploit that material as part of,
   or in connection with, the deliverable. This licence does not transfer
   ownership of the Background Material.
 - Work created specifically as a deliverable under the statement of work is
-  work product, not Background Material, and belongs to Stardial under section 4
+  work product, not Background Material, and belongs to chann-pay-Stardial under section 4
   of
   [Contractor Terms: Balance, Breach, Third-Party Tools, and Exit](./contractor-terms-breach-and-exit.md#4-data-and-access-portability).
   The contractor must obtain any rights from its personnel or subcontractors
   needed to give effect to that ownership. Third-party and open-source material
-  remains subject to its applicable licence and is not assigned to Stardial.
+  remains subject to its applicable licence and is not assigned to chann-pay-Stardial.
 
 ## 1A. Invoicing and Payment
 
-This section sets what an invoice must contain, how Stardial approves it, when it
+This section sets what an invoice must contain, how chann-pay-Stardial approves it, when it
 is due, and what happens when payment is late. It applies to every invoice under
 a statement of work. Billing contacts, currency, and any recurring fees are named
 in the statement of work.
@@ -121,7 +121,7 @@ Each invoice is a written document (PDF or email) and must show:
 
 1. A unique **invoice number** and the **issue date**.
 2. The contractor's legal name, address, and tax registration details, and the
-   Stardial billing entity named in the statement of work.
+   chann-pay-Stardial billing entity named in the statement of work.
 3. The **statement of work reference** and, where relevant, the milestone or
    deliverable and any approved change request the invoice covers.
 4. **Evidence of acceptance** for each deliverable billed: a link to the recorded
@@ -153,17 +153,17 @@ Each invoice is a written document (PDF or email) and must show:
    It is received on the day it reaches that contact; one received after the end
    of a business day, or on a non-business day, counts as received on the next
    business day.
-2. **Completeness check.** Within **5 business days** of receipt, Stardial
+2. **Completeness check.** Within **5 business days** of receipt, chann-pay-Stardial
    confirms the invoice is complete or returns it with a written list of the
    missing or incorrect items. A returned invoice is treated as not received
    until the contractor delivers a corrected one.
 3. **Review.** Within **10 business days** of receiving a complete invoice,
-   Stardial checks it against accepted deliverables, approved change requests,
+   chann-pay-Stardial checks it against accepted deliverables, approved change requests,
    the budget, and credits owed, then either approves it in writing or notifies
    the contractor of the items it disputes, with reasons.
-4. **Deemed approval.** If Stardial neither approves nor disputes the invoice
+4. **Deemed approval.** If chann-pay-Stardial neither approves nor disputes the invoice
    within those **10 business days**, the invoice is treated as approved.
-5. **Partial disputes.** Stardial approves and pays the undisputed part on time.
+5. **Partial disputes.** chann-pay-Stardial approves and pays the undisputed part on time.
    The disputed part follows the process in section 3, and the contractor issues
    a corrected invoice or credit note once it is resolved.
 6. **Later corrections.** Approving or paying an invoice does not accept a
@@ -173,11 +173,11 @@ Each invoice is a written document (PDF or email) and must show:
 
 ### Due dates
 
-- Payment is due **30 calendar days** after Stardial receives a complete, correct
+- Payment is due **30 calendar days** after chann-pay-Stardial receives a complete, correct
   invoice. Approval, including deemed approval, does not change the due date.
 - If the due date is not a business day, payment is due on the next business
   day.
-- Payment is made when Stardial initiates the transfer to the account on the
+- Payment is made when chann-pay-Stardial initiates the transfer to the account on the
   invoice, in the invoice currency. Each party bears its own bank charges.
 - Taxes and withholding follow section 2.
 - A disputed amount later agreed or decided to be payable is due within **10
@@ -193,7 +193,7 @@ Each invoice is a written document (PDF or email) and must show:
   the dispute is pending. If it is resolved as payable and not paid within **10
   business days**, interest accrues on it from the end of that period.
 - The contractor claims interest with a statement showing the overdue invoice,
-  the number of days late, and the calculation. Stardial pays it with the overdue
+  the number of days late, and the calculation. chann-pay-Stardial pays it with the overdue
   amount, or within **10 business days** of the statement if the amount has
   already been paid.
 - An undisputed amount that is still unpaid after the contractor gives written
@@ -208,24 +208,24 @@ Each invoice is a written document (PDF or email) and must show:
   is responsible for its own tax registration, filings, and work authorisation.
 - The contractor identifies the jurisdiction where the work is performed and
   obtains every licence, permit, registration, and approval that the delivery
-  location requires before starting that work. Copies are provided to Stardial
+  location requires before starting that work. Copies are provided to chann-pay-Stardial
   on request, and any renewal or condition is tracked for the duration of the
   engagement.
 - The contractor must not use the engagement to handle export-controlled
   technology, sanctioned parties, or restricted data. Flag anything that might
   qualify before work starts.
-- Stardial data stays in the systems Stardial designates. The contractor must
+- chann-pay-Stardial data stays in the systems chann-pay-Stardial designates. The contractor must
   not move it to another country or provider without written approval.
 - Fees and rates in the statement of work are exclusive of VAT or other
   transaction taxes. The contractor is responsible for its income, payroll, and
   employment taxes and registrations. Where a transaction tax applies, the
-  contractor must state it separately on a valid tax invoice, and Stardial pays
+  contractor must state it separately on a valid tax invoice, and chann-pay-Stardial pays
   it with the undisputed invoice.
 - The paying party may deduct and remit any withholding tax required by law and
   must provide the official remittance evidence to the other party within
   **10 business days** of receiving it. The parties will provide reasonable
   documentation needed to apply the correct tax treatment.
-- If a local law conflicts with these terms, notify Stardial and the parties will
+- If a local law conflicts with these terms, notify chann-pay-Stardial and the parties will
   agree a workaround in writing before proceeding.
 
 ## 3. Dispute Resolution
@@ -275,22 +275,22 @@ misappropriation is permitted at any stage.
 
 ## 4. Exit and Transition
 
-- Either party may end the engagement with **30 days' written notice**; Stardial
+- Either party may end the engagement with **30 days' written notice**; chann-pay-Stardial
   may end it immediately for uncured breach or non-performance.
 - On exit the contractor must, within **10 business days**: hand over all work
-  product and documentation, return or destroy Stardial data and credentials, and
+  product and documentation, return or destroy chann-pay-Stardial data and credentials, and
   provide a written status of unfinished work.
 - The contractor provides up to **5 business days** of transition assistance to
-  Stardial or a replacement provider, at the agreed rate.
-- Access to Stardial systems ends on the last day of the engagement, or sooner on
+  chann-pay-Stardial or a replacement provider, at the agreed rate.
+- Access to chann-pay-Stardial systems ends on the last day of the engagement, or sooner on
   request.
 - Payment for accepted work remains due after exit; prepaid but undelivered work
   is refunded.
 
 ## 5. Non-Solicitation
 
-- During the engagement and for **12 months** after its termination or expiry for any reason, the contractor shall not, directly or indirectly, solicit, entice away, employ, engage, or contract with any employee, contractor, or commercial partner of Stardial who was involved in or known to the contractor through the engagement, or encourage any such person to leave or terminate their relationship with Stardial.
-- General public advertisements or job postings not specifically targeted at Stardial personnel are exempt from this restriction.
+- During the engagement and for **12 months** after its termination or expiry for any reason, the contractor shall not, directly or indirectly, solicit, entice away, employ, engage, or contract with any employee, contractor, or commercial partner of chann-pay-Stardial who was involved in or known to the contractor through the engagement, or encourage any such person to leave or terminate their relationship with chann-pay-Stardial.
+- General public advertisements or job postings not specifically targeted at chann-pay-Stardial personnel are exempt from this restriction.
 
 ## 6. Assignment
 

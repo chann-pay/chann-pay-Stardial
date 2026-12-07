@@ -1,6 +1,6 @@
 # Production Secret Rotation Runbook
 
-This runbook establishes standard operating procedures for rotating security-sensitive credentials and cryptographic keys in Stardial's production environment. Follow the documented sequences to guarantee zero downtime, prevent service disruption, and maintain audit compliance.
+This runbook establishes standard operating procedures for rotating security-sensitive credentials and cryptographic keys in chann-pay-Stardial's production environment. Follow the documented sequences to guarantee zero downtime, prevent service disruption, and maintain audit compliance.
 
 ---
 
@@ -36,7 +36,7 @@ This runbook establishes standard operating procedures for rotating security-sen
 
 ## 🔑 2. JWT Secret Rotation Procedure
 
-Stardial signs user authentication tokens and email verification links using symmetric keys configured via `JWT_SECRET`, `JWT_REFRESH_SECRET`, and `EMAIL_TOKEN_SECRET`.
+chann-pay-Stardial signs user authentication tokens and email verification links using symmetric keys configured via `JWT_SECRET`, `JWT_REFRESH_SECRET`, and `EMAIL_TOKEN_SECRET`.
 
 ### A. Prerequisites & Parameters
 - **Access Token TTL**: Configured via `JWT_EXPIRES_IN` (default: `24h`).
@@ -78,9 +78,9 @@ NEW_EMAIL_TOKEN_SECRET=$(openssl rand -hex 64)
 #### Step 3: Phase 1 Verification
 1. **Issue new token**: Authenticate via auth login endpoint:
    ```bash
-   curl -s -X POST https://api.stardial.com/v1/auth/login \
+   curl -s -X POST https://api.chann-pay-Stardial.com/v1/auth/login \
      -H "Content-Type: application/json" \
-     -d '{"email":"smoke-test@stardial.com","password":"<TEST_PASSWORD>"}'
+     -d '{"email":"smoke-test@chann-pay-Stardial.com","password":"<TEST_PASSWORD>"}'
    ```
    *Verify response contains a valid token signed with the new key.*
 2. **Verify authenticated call with new token**:
@@ -88,7 +88,7 @@ NEW_EMAIL_TOKEN_SECRET=$(openssl rand -hex 64)
    curl -s -o /dev/null -w "%{http_code}\n" \
      -H "Authorization: Bearer <NEW_TOKEN>" \
      -H "Content-Type: application/json" \
-     https://api.stardial.com/v1/users/me
+     https://api.chann-pay-Stardial.com/v1/users/me
    ```
    *Expected code: `200`.*
 3. **Verify backward-compatibility**:
@@ -96,7 +96,7 @@ NEW_EMAIL_TOKEN_SECRET=$(openssl rand -hex 64)
    curl -s -o /dev/null -w "%{http_code}\n" \
      -H "Authorization: Bearer <PREVIOUS_TOKEN>" \
      -H "Content-Type: application/json" \
-     https://api.stardial.com/v1/users/me
+     https://api.chann-pay-Stardial.com/v1/users/me
    ```
    *Expected code: `200`.*
 
@@ -111,7 +111,7 @@ Once the 24-hour expiration window elapsed:
    ```bash
    curl -s -o /dev/null -w "%{http_code}\n" \
      -H "Authorization: Bearer <PREVIOUS_TOKEN>" \
-     https://api.stardial.com/v1/users/me
+     https://api.chann-pay-Stardial.com/v1/users/me
    ```
    *Expected code: `401`.*
 
@@ -150,7 +150,7 @@ If rotating due to suspected key leakage or during active settlement:
    ```
 2. Confirm admin write routes return `503`:
    ```bash
-   curl -s -i -X POST https://api.stardial.com/splits/admin/freeze \
+   curl -s -i -X POST https://api.chann-pay-Stardial.com/splits/admin/freeze \
      -H "x-admin-api-key: <CURRENT_KEY>"
    ```
    *Expect `503 payments_admin_writes_disabled`.*
@@ -169,14 +169,14 @@ If rotating due to suspected key leakage or during active settlement:
    ```bash
    curl -s -o /dev/null -w "%{http_code}\n" \
      -H "x-admin-api-key: <NEW_PAYMENTS_ADMIN_KEY>" \
-     https://api.stardial.com/splits/admin/status
+     https://api.chann-pay-Stardial.com/splits/admin/status
    ```
    *Expected code: `200`.*
 2. **Negative check with old key (Revocation check)**:
    ```bash
    curl -s -o /dev/null -w "%{http_code}\n" \
      -H "x-admin-api-key: <OLD_PAYMENTS_ADMIN_KEY>" \
-     https://api.stardial.com/splits/admin/status
+     https://api.chann-pay-Stardial.com/splits/admin/status
    ```
    *Expected code: `401`.*
 3. **Audit Log Verification**:
@@ -198,7 +198,7 @@ If external clients or automated services cannot authenticate:
    ```bash
    curl -s -o /dev/null -w "%{http_code}\n" \
      -H "x-admin-api-key: <OLD_PAYMENTS_ADMIN_KEY>" \
-     https://api.stardial.com/splits/admin/status
+     https://api.chann-pay-Stardial.com/splits/admin/status
    ```
    *Expected code: `200`.*
 
@@ -293,7 +293,7 @@ Zero-downtime database credential rotation requires dual-user role staging in Po
    - Restart backend instances rolling one by one.
    - Monitor connection pool migration in PostgreSQL:
      ```sql
-     SELECT usename, count(*) FROM pg_stat_activity WHERE datname = 'stardial' GROUP BY usename;
+     SELECT usename, count(*) FROM pg_stat_activity WHERE datname = 'chann-pay-Stardial' GROUP BY usename;
      ```
 4. **Drop Old User**:
    Once all connections from `stardial_backend_v1` drop to 0:
@@ -322,8 +322,8 @@ Initiate an emergency rollback immediately if any of the following occur post-ro
 
 | Issue Encountered | Immediate Rollback Step | Verification Check |
 | :--- | :--- | :--- |
-| **JWT Login / Session Failures** | Revert `JWT_SECRET` to previous value in vault and redeploy. | `curl -I https://api.stardial.com/v1/users/me` with previous token |
-| **Admin Route 401s** | Restore previous `PAYMENTS_ADMIN_API_KEY` in vault and redeploy. | `curl -H "x-admin-api-key: <OLD_KEY>" https://api.stardial.com/splits/admin/status` |
+| **JWT Login / Session Failures** | Revert `JWT_SECRET` to previous value in vault and redeploy. | `curl -I https://api.chann-pay-Stardial.com/v1/users/me` with previous token |
+| **Admin Route 401s** | Restore previous `PAYMENTS_ADMIN_API_KEY` in vault and redeploy. | `curl -H "x-admin-api-key: <OLD_KEY>" https://api.chann-pay-Stardial.com/splits/admin/status` |
 | **Admin Payout Outages** | Toggle `PAYMENTS_ADMIN_WRITE_ENABLED=false` to halt mutations safely. | Admin routes return `503 payments_admin_writes_disabled` |
 | **DB Connection Errors** | Point `DATABASE_URL` back to previous database credentials. | `SELECT count(*) FROM pg_stat_activity` & `/health` |
 | **Operator Tx Failures** | Point `SOROBAN_OPERATOR_SECRET_KEY` back to funded previous key. | Submit low-gas canary call |
@@ -340,7 +340,7 @@ npm run build
 pm2 restart stardial-backend
 
 # Verify health status
-curl -s https://api.stardial.com/health | jq .
+curl -s https://api.chann-pay-Stardial.com/health | jq .
 ```
 
 ---

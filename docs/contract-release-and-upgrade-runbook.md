@@ -1,6 +1,6 @@
 # Contract Release and Upgrade Runbook
 
-This runbook describes the end-to-end release/upgrade path for the `contracts/` workspace in Stardial.
+This runbook describes the end-to-end release/upgrade path for the `contracts/` workspace in chann-pay-Stardial.
 
 ## Contract Interface Changes
 - Before releasing any interface-affecting update, complete [CONTRACT_INTERFACE_RELEASE_CHECKLIST.md](./CONTRACT_INTERFACE_RELEASE_CHECKLIST.md).
@@ -9,7 +9,7 @@ This runbook describes the end-to-end release/upgrade path for the `contracts/` 
 ## 1. Prerequisites
 - Rust toolchain 1.76+ (stable)
 - `cargo` installed and on PATH
-- Node.js 18+ for regenerating `contracts/interface/stardial.contract-interface.json`
+- Node.js 18+ for regenerating `contracts/interface/chann-pay-Stardial.contract-interface.json`
 - Soroban CLI (v0.28+ recommended)
 - Stellar CLI (for non‑WASM key management as needed)
 - Local testnet account with Lumens for fees
@@ -22,7 +22,7 @@ This runbook describes the end-to-end release/upgrade path for the `contracts/` 
 4. `cargo clippy --all-targets -- -D warnings`
 5. `cd .. && npm run generate:contract-interface`
 6. `npm run generate:contract-types`
-7. Confirm `contracts/interface/stardial.contract-interface.json` and generated types are committed with any contract surface change.
+7. Confirm `contracts/interface/chann-pay-Stardial.contract-interface.json` and generated types are committed with any contract surface change.
 
 ## 3. Build WASM bundle
 1. `cargo build --release --target wasm32-unknown-unknown`
@@ -151,7 +151,7 @@ Before starting an upgrade, review the [Contract Storage Layout and Migrations](
 - [ ] All tests pass locally + GitHub Actions
 - [ ] Version and CLI docs aligned (`README.md`, `docs/SOROBAN_SETUP.md`)
 - [ ] Contract event behavior is stable
-- [ ] `contracts/interface/stardial.contract-interface.json` refreshed and reviewed
+- [ ] `contracts/interface/chann-pay-Stardial.contract-interface.json` refreshed and reviewed
 - [ ] Runbook updated for any new contract entrypoints
 - [ ] Release note summarized in PR
 

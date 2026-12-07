@@ -6,7 +6,7 @@ labels: deploy, high priority
 assignees: ''
 ---
 
-## Deploy Checklist — Stardial
+## Deploy Checklist — chann-pay-Stardial
 
 Link the PR this deploy is based on: <!-- #PR_NUMBER -->
 

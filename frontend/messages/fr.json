@@ -8,18 +8,18 @@
   },
   "Metadata": {
     "home": {
-      "title": "Stardial",
+      "title": "chann-pay-Stardial",
       "description": "Créez, gérez et distribuez des parts de royalties pour les collaborateurs créatifs sur Stellar."
     },
     "settings": {
       "title": "Paramètres",
-      "description": "Gérez votre compte Stardial, votre wallet et vos préférences de notification."
+      "description": "Gérez votre compte chann-pay-Stardial, votre wallet et vos préférences de notification."
     },
     "receipt": {
       "title": "Reçu de transaction",
-      "description": "Consultez le statut, le montant, le token et le réseau d'un reçu de transaction Stardial.",
+      "description": "Consultez le statut, le montant, le token et le réseau d'un reçu de transaction chann-pay-Stardial.",
       "titleWithReference": "Reçu {reference}",
-      "descriptionWithReference": "Consultez le statut, le montant, le token et le réseau de la transaction Stardial {reference}."
+      "descriptionWithReference": "Consultez le statut, le montant, le token et le réseau de la transaction chann-pay-Stardial {reference}."
     }
   },
   "SplitApp": {

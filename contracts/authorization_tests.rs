@@ -1,6 +1,6 @@
 #![cfg(test)]
 
-//! Authorization boundary tests for Stardial (issue #865).
+//! Authorization boundary tests for chann-pay-Stardial (issue #865).
 //!
 //! These tests verify that sensitive state-mutating entry points enforce their
 //! documented authorization boundaries and that rejected calls do not mutate
@@ -30,7 +30,7 @@ use soroban_sdk::{testutils::Address as _, token, vec, Address, Env, String, Sym
 // Shared helpers
 // -----------------------------------------------------------------------------
 
-/// Registers a Stardial contract and returns a ready-to-use client.
+/// Registers a chann-pay-Stardial contract and returns a ready-to-use client.
 fn make_client(env: &Env) -> StardialContractClient {
     let contract_id = env.register_contract(None, StardialContract);
     StardialContractClient::new(env, &contract_id)

@@ -1,6 +1,6 @@
-# Stardial Contractor Agreement Terms
+# chann-pay-Stardial Contractor Agreement Terms
 
-This document defines the baseline terms Stardial expects in contractor agreements.
+This document defines the baseline terms chann-pay-Stardial expects in contractor agreements.
 It covers quality standards, acceptance and sign-off, payment, security obligations,
 subcontractor management, confidentiality duration, and ongoing service levels.
 Individual contracts may add stricter terms, but should not weaken the ones below.
@@ -14,7 +14,7 @@ deliverable is only complete when all of the following hold:
 | ------------- | ---------------------------------------------------------------------- |
 | Functionality | All acceptance criteria in the statement of work pass                  |
 | Tests         | New or changed behaviour is covered by automated tests that pass in CI |
-| Review        | The pull request is approved by a Stardial reviewer                    |
+| Review        | The pull request is approved by a chann-pay-Stardial reviewer                    |
 | Documentation | User-facing behaviour changes are reflected in the `docs/` folder      |
 | Style         | Existing lint, format, and repository conventions are followed         |
 | Security      | No new high or critical findings from dependency or secret scanning    |
@@ -27,7 +27,7 @@ includes operating or supporting a production service. Other numeric targets
 
 1. The contractor submits the deliverable as a pull request or shared artifact
    with a short summary of what changed and how it was verified.
-2. The Stardial reviewer acknowledges the submission within **2 business days**
+2. The chann-pay-Stardial reviewer acknowledges the submission within **2 business days**
    and either approves it or returns written comments.
 3. The contractor has **5 business days** to respond to review comments. Silence
    from the reviewer past the acknowledgement window counts as a request for an
@@ -48,42 +48,42 @@ The contractor must:
 - Follow secure development practices: no secrets or credentials in code or
   logs, input validation on all external data, and dependency updates for
   known vulnerabilities.
-- Keep access to Stardial systems limited to what the work requires, use
+- Keep access to chann-pay-Stardial systems limited to what the work requires, use
   individual accounts (never shared logins), and enable multi-factor
   authentication wherever available.
 - Revoke all access within **5 business days** of the engagement ending or on
   request.
 - Report any suspected security incident, data exposure, or leaked credential
-  to the Stardial maintainers within **24 hours** of discovery, and cooperate
+  to the chann-pay-Stardial maintainers within **24 hours** of discovery, and cooperate
   with containment and remediation.
-- Not copy, retain, or reuse Stardial data or code outside the engagement
+- Not copy, retain, or reuse chann-pay-Stardial data or code outside the engagement
   without written permission.
 
-Stardial may audit access and repository activity related to the engagement.
+chann-pay-Stardial may audit access and repository activity related to the engagement.
 
 ## 4. Subcontractors
 
 Before engaging any subcontractor, the contractor must submit a written approval
-request to Stardial identifying the subcontractor, the scope of work, and any
-access to Stardial systems or confidential information the subcontractor will
-require. Stardial has **5 business days** to approve or reject the request in
+request to chann-pay-Stardial identifying the subcontractor, the scope of work, and any
+access to chann-pay-Stardial systems or confidential information the subcontractor will
+require. chann-pay-Stardial has **5 business days** to approve or reject the request in
 writing; silence past that window does not constitute approval. The contractor
 must not start any subcontractor on work until written approval is received.
 
 Once approved:
 
-- The contractor remains fully responsible to Stardial for all work performed
+- The contractor remains fully responsible to chann-pay-Stardial for all work performed
   by a subcontractor.
 - Subcontractors must accept, in writing, all security and confidentiality
   obligations in this document before starting work (flow-down obligations). The
-  contractor must supply Stardial with a copy of each executed flow-down
+  contractor must supply chann-pay-Stardial with a copy of each executed flow-down
   agreement on request.
 - The contractor must oversee subcontractor output, review it before submission,
   and ensure it meets the quality standards in section 1.
 - If a subcontractor fails to deliver or introduces a defect, the contractor
   must provide a remediation plan within **5 business days** and fix the issue
-  at no additional cost to Stardial.
-- Stardial may withdraw approval for a subcontractor at any time for security,
+  at no additional cost to chann-pay-Stardial.
+- chann-pay-Stardial may withdraw approval for a subcontractor at any time for security,
   conflict-of-interest, or performance reasons, and the contractor must
   transition that work away within a reasonable period agreed in writing.
 
@@ -114,7 +114,7 @@ must be resolved before handover; they do not waive the targets below.
 
 The contractor owns monitoring, incident triage, recovery, status updates, and
 maintenance for covered services, including coordinating with its subcontractors
-and hosting providers. Stardial supplies agreed access and reports incidents
+and hosting providers. chann-pay-Stardial supplies agreed access and reports incidents
 through the recorded support channel. A change to scope, fees, or coverage
 requires a written change order agreed by both parties; stricter targets may be
 agreed, but these baseline commitments cannot be reduced unilaterally.
@@ -147,17 +147,17 @@ ledger confirmation is measured separately from API acknowledgement and must not
 be represented as completed settlement. The statement of work must name any
 operation requiring a separate end-to-end completion target before handover.
 
-Planned maintenance is excluded only with **48 hours' notice**, Stardial's written
+Planned maintenance is excluded only with **48 hours' notice**, chann-pay-Stardial's written
 approval of the window, and a maximum of **4 hours per month**; overruns count as
 downtime. Emergency maintenance counts as downtime. A failure caused solely by
-Stardial or an external network outside the contractor's control may be excluded
+chann-pay-Stardial or an external network outside the contractor's control may be excluded
 only for the evidenced affected duration and operations. Contractor-selected
 hosting, subcontractor failures, and failures of agreed retry or failover measures
 are not excluded. The contractor must document each exclusion in the report;
 support and communication obligations continue during excluded events.
 
 The contractor retains timestamped checks, request timing records, and incident
-records for **90 days** and gives Stardial read access. Monitoring gaps cannot be
+records for **90 days** and gives chann-pay-Stardial read access. Monitoring gaps cannot be
 treated as successful operation: reconstruct them from verifiable records or
 count the unverified interval as downtime. Report a response-time period with no
 eligible requests as "no traffic", not as a measured pass. A month with no
@@ -193,7 +193,7 @@ time in its response. A workaround must restore the affected operation safely;
 closing a ticket alone does not stop the restoration clock. The contractor must
 escalate any missed response or restoration deadline to both nominated escalation
 contacts immediately and continue working and providing updates. Priority may be
-lowered only with Stardial's written agreement. Security reporting under section 3
+lowered only with chann-pay-Stardial's written agreement. Security reporting under section 3
 still applies; it does not extend the shorter P1 deadline.
 
 ### Reporting and remedies
@@ -257,14 +257,14 @@ written change order approved by both parties.
   monthly in arrears, within **5 business days** after month-end, with an
   itemised statement of work completed and approved time records where
   applicable.
-- A correct, undisputed invoice is due **30 calendar days** after Stardial
+- A correct, undisputed invoice is due **30 calendar days** after chann-pay-Stardial
   receives it. An invoice must identify the engagement and billing period,
   describe the work or milestone, show the agreed rates and amounts, state any
   applicable tax separately, and include the contractor's payment details and
   required tax invoice.
-- Stardial must notify the contractor in writing of any disputed amount within
+- chann-pay-Stardial must notify the contractor in writing of any disputed amount within
   **10 business days** of receipt, explaining the reason. The parties will work
-  promptly to resolve it. Stardial pays the undisputed portion by the original
+  promptly to resolve it. chann-pay-Stardial pays the undisputed portion by the original
   due date; a corrected invoice for an agreed adjustment is due **30 calendar
   days** after receipt.
 - Interest accrues only on an overdue, undisputed amount, from the day after its
@@ -273,7 +273,7 @@ written change order approved by both parties.
   undisputed amount only after giving **5 business days' written notice** and an
   opportunity to pay; deadlines extend by the duration of a suspension caused by
   non-payment.
-- Stardial pays in the statement-of-work currency, subject only to withholding
+- chann-pay-Stardial pays in the statement-of-work currency, subject only to withholding
   required by law. Any withholding and tax documentation are handled as stated
   in section 2 of
   [`Contractor Terms: Scope, Compliance, Disputes, and Exit`](./contractor-terms-commercial-and-legal.md).
@@ -312,7 +312,7 @@ Either party may request an extension of the initial term in writing at least
 
 An extension is effective only when both parties confirm it in writing. A
 contractor who continues work after the initial term without a signed extension
-does so at their own risk; Stardial is not obliged to pay for work performed
+does so at their own risk; chann-pay-Stardial is not obliged to pay for work performed
 outside the agreed term unless it approves an extension in writing.
 
 ### 7.5 Price adjustments on renewal

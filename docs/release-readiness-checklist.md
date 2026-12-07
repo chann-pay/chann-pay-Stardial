@@ -1,6 +1,6 @@
 # Release Readiness Checklist (Contracts)
 
-This checklist is the authoritative guide for contract release flow in Stardial.
+This checklist is the authoritative guide for contract release flow in chann-pay-Stardial.
 
 **Runbooks:** [docs/runbooks/README.md](./runbooks/README.md) — contracts (#436), CI/CD (#437), ops (#438), frontend (#439).
 

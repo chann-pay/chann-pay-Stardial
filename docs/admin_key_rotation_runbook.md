@@ -1,6 +1,6 @@
 # Soroban Contract Admin Key Rotation Runbook
 
-This runbook outlines the operational procedure for rotating the administrative signing key (`ADMIN_SECRET`) for Stardial's Soroban smart contracts on Stellar.
+This runbook outlines the operational procedure for rotating the administrative signing key (`ADMIN_SECRET`) for chann-pay-Stardial's Soroban smart contracts on Stellar.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: Bug Report
-about: Report a bug to help us improve Stardial
+about: Report a bug to help us improve chann-pay-Stardial
 title: "[Bug]: "
 labels: bug
 assignees: ''

@@ -133,10 +133,10 @@ BACKEND_URL=https://api.example.com REQUIRE_READY=true node scripts/check-mainne
 
 ```bash
 # Single origin (Vercel preview URL)
-CORS_ORIGIN=https://stardial.vercel.app
+CORS_ORIGIN=https://chann-pay-Stardial.vercel.app
 
 # Multiple origins — comma-separated (Vercel + custom domain)
-CORS_ORIGIN=https://stardial.vercel.app,https://app.stardial.com,https://stardial.com
+CORS_ORIGIN=https://chann-pay-Stardial.vercel.app,https://app.chann-pay-Stardial.com,https://chann-pay-Stardial.com
 ```
 
 If `CORS_ORIGIN` is missing or contains `*` in production the process will refuse to start with a descriptive error.

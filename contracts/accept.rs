@@ -23,7 +23,7 @@ use soroban_sdk::{testutils::Address as _, vec, Address, Env, String, Symbol, Ve
 // Shared helpers
 // -----------------------------------------------------------------------------
 
-/// Creates a test environment with a registered Stardial contract and token.
+/// Creates a test environment with a registered chann-pay-Stardial contract and token.
 ///
 /// Authentication is mocked because these tests focus on collaborator
 /// validation rather than Soroban authorization.

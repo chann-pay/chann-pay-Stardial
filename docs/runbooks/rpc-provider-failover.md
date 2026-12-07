@@ -14,7 +14,7 @@ Initiate failover when **two or more** of the following are observed within a 5-
 |---------|-----------------|
 | RPC timeout errors appear in backend logs (`RPC timeout`) | Log aggregator (Datadog / ELK) — filter on `"RPC timeout"` |
 | `GET /health/ready` returns unhealthy | Uptime monitor / load-balancer health check |
-| Payment or distribution transactions fail to confirm on-chain | `stardial.transaction.failed` metric spike |
+| Payment or distribution transactions fail to confirm on-chain | `chann-pay-Stardial.transaction.failed` metric spike |
 | `soroban_rpc_error_rate` metric exceeds 10 % over 5 min | Grafana / observability dashboard |
 | Provider status page shows degraded or outage | Stellar provider status pages |
 
@@ -46,7 +46,7 @@ kubectl get secret stardial-backend-env -o jsonpath='{.data.SOROBAN_RPC_URL}' | 
 ## Config Change and Deployment Order
 
 > **Never change `SOROBAN_RPC_URL` while a batch distribution is in flight.**  
-> Check the `stardial.distribution.in_progress` metric or confirm with the on-call engineer first.
+> Check the `chann-pay-Stardial.distribution.in_progress` metric or confirm with the on-call engineer first.
 
 1. **Update the environment secret** (or `.env` file for the affected environment):
 

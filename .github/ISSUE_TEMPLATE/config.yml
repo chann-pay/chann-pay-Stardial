@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Stardial Discussions
-    url: https://github.com/Split-Naira/Stardial/discussions
+  - name: chann-pay-Stardial Discussions
+    url: https://github.com/chann-pay/chann-pay-Stardial/discussions
     about: Ask questions and discuss ideas before opening an issue
   - name: Security Policy
-    url: https://github.com/Split-Naira/Stardial/blob/main/SECURITY.md
+    url: https://github.com/chann-pay/chann-pay-Stardial/blob/main/SECURITY.md
     about: Report security vulnerabilities responsibly

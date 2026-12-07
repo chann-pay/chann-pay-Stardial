@@ -1,6 +1,6 @@
 # Frontend Docker Setup
 
-This document explains how to build and run the Stardial frontend using Docker.
+This document explains how to build and run the chann-pay-Stardial frontend using Docker.
 
 ## Building the Docker Image
 
@@ -25,7 +25,7 @@ docker run -p 3000:3000 stardial-frontend
 
 ```bash
 docker run -p 3000:3000 \
-  -e NEXT_PUBLIC_API_URL=https://api.stardial.com \
+  -e NEXT_PUBLIC_API_URL=https://api.chann-pay-Stardial.com \
   -e NEXT_PUBLIC_STELLAR_NETWORK=testnet \
   stardial-frontend
 ```

@@ -1,6 +1,6 @@
 ---
 name: Feature Request
-about: Suggest an idea for Stardial
+about: Suggest an idea for chann-pay-Stardial
 title: "[Feature]: "
 labels: enhancement
 assignees: ''
@@ -8,7 +8,7 @@ assignees: ''
 
 ## Area
 
-Which part of Stardial does this affect? (e.g. frontend, backend, contracts, CI/CD, docs)
+Which part of chann-pay-Stardial does this affect? (e.g. frontend, backend, contracts, CI/CD, docs)
 
 ## Problem
 

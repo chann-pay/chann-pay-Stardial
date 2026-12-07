@@ -24,7 +24,7 @@ FRONTEND_DIR="frontend"
 BACKEND_DIR="backend"
 ARTIFACT_DIR="$CONTRACTS_DIR/target/wasm32v1-none/release"
 
-echo "Stardial Contract Release Sync"
+echo "chann-pay-Stardial Contract Release Sync"
 echo "=============================="
 
 if [ ! -f "$ARTIFACT_DIR/stardial_contract.wasm" ]; then

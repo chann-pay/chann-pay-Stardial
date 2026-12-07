@@ -21,7 +21,7 @@ Use this checklist for any change that can affect the contract interface artifac
 - [ ] Regenerate contract-derived TypeScript types:
   - [ ] `npm run generate:contract-types`
 - [ ] Verify updated files are reviewed and committed:
-  - [ ] `contracts/interface/stardial.contract-interface.json`
+  - [ ] `contracts/interface/chann-pay-Stardial.contract-interface.json`
   - [ ] `backend/src/generated/contract-types.ts`
   - [ ] `frontend/src/generated/contract-types.ts`
 

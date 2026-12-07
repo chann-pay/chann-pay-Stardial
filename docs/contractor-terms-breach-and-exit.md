@@ -9,7 +9,7 @@ this document wins for process.
 
 - Neither party is required to accept unlimited liability. Each party is
   responsible for its own acts and omissions.
-- Stardial provides access, feedback, and decisions within the timeframes in the
+- chann-pay-Stardial provides access, feedback, and decisions within the timeframes in the
   statement of work; the contractor provides the agreed deliverables.
 - Delay caused by one party extends the other party's deadlines by the same
   amount of time.
@@ -34,7 +34,7 @@ this document wins for process.
 
 ## 3. Third-Party Tools and Licenses
 
-- Stardial provides and pays for accounts and licenses it requires the
+- chann-pay-Stardial provides and pays for accounts and licenses it requires the
   contractor to use (repository access, hosting, paid APIs).
 - The contractor provides and pays for their own general tooling (editor, local
   machine, general-purpose software).
@@ -52,13 +52,13 @@ this document wins for process.
 ## 4. Data and Access Portability
 
 - Work product created specifically for the engagement (including code, designs,
-  documents, and credentials created for it) belongs to Stardial, subject to the
+  documents, and credentials created for it) belongs to chann-pay-Stardial, subject to the
   retained ownership and licences for approved Background Materials and
   third-party components in
   [Contractor Terms: Scope, Compliance, Disputes, and Exit](./contractor-terms-commercial-and-legal.md#16-pre-existing-materials-and-intellectual-property).
-  The contractor assigns to Stardial all rights it holds in that work product
+  The contractor assigns to chann-pay-Stardial all rights it holds in that work product
   and must obtain equivalent assignments from its personnel and subcontractors.
-- Stardial keeps administrator access to every system used for the engagement
+- chann-pay-Stardial keeps administrator access to every system used for the engagement
   and can export its data at any time, including during the engagement.
 - On request or within **10 business days** of the engagement ending, the
   contractor must hand over all work product, documentation needed to run it,

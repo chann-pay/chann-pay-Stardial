@@ -1,6 +1,6 @@
-# Stardial — End-to-End Deployment Runbook
+# chann-pay-Stardial — End-to-End Deployment Runbook
 
-This is the single authoritative guide for deploying Stardial from source to a running environment. It covers testnet, staging, and production in order. A new operator should be able to complete a full release without asking maintainers.
+This is the single authoritative guide for deploying chann-pay-Stardial from source to a running environment. It covers testnet, staging, and production in order. A new operator should be able to complete a full release without asking maintainers.
 
 **Related docs:**
 - [Contract Release & Upgrade Runbook](./contract-release-and-upgrade-runbook.md)
@@ -65,9 +65,9 @@ See [docs/secrets.md](./secrets.md) for authoritative secret handling, rotation 
 | Variable | Description | Example |
 |---|---|---|
 | `PORT` | HTTP port the API listens on | `3001` |
-| `CORS_ORIGIN` | Comma-separated allowed origins | `https://app.stardial.com` |
+| `CORS_ORIGIN` | Comma-separated allowed origins | `https://app.chann-pay-Stardial.com` |
 | `LOG_LEVEL` | Winston log level | `info` |
-| `DATABASE_URL` | PostgreSQL connection string | `postgresql://user:pass@host:5432/stardial` |
+| `DATABASE_URL` | PostgreSQL connection string | `postgresql://user:pass@host:chann-pay/chann-pay-Stardial` |
 | `HORIZON_URL` | Stellar Horizon endpoint | `https://horizon-testnet.stellar.org` |
 | `SOROBAN_RPC_URL` | Soroban RPC endpoint | `https://soroban-testnet.stellar.org` |
 | `SOROBAN_NETWORK_PASSPHRASE` | Network passphrase | `Test SDF Network ; September 2015` |
@@ -82,7 +82,7 @@ See [docs/secrets.md](./secrets.md) for authoritative secret handling, rotation 
 | `NEXT_PUBLIC_SOROBAN_RPC_URL` | Soroban RPC endpoint | `https://soroban-testnet.stellar.org` |
 | `NEXT_PUBLIC_CONTRACT_ID` | Deployed Soroban contract ID | `C...` |
 | `NEXT_PUBLIC_HORIZON_URL` | Stellar Horizon endpoint | `https://horizon-testnet.stellar.org` |
-| `NEXT_PUBLIC_API_BASE_URL` | Backend API base URL | `https://api.stardial.com` |
+| `NEXT_PUBLIC_API_BASE_URL` | Backend API base URL | `https://api.chann-pay-Stardial.com` |
 
 ### Network passphrases
 
@@ -122,7 +122,7 @@ npm run generate:contract-interface
 npm run generate:contract-types
 ```
 
-Review diffs in `contracts/interface/stardial.contract-interface.json` and `backend/src/generated/contract-types.ts` / `frontend/src/generated/contract-types.ts`. Commit any changes before deploying.
+Review diffs in `contracts/interface/chann-pay-Stardial.contract-interface.json` and `backend/src/generated/contract-types.ts` / `frontend/src/generated/contract-types.ts`. Commit any changes before deploying.
 
 ### Step 3 — Deploy contract to testnet
 
@@ -294,7 +294,7 @@ docker run -p 3000:3000 \
   -e NEXT_PUBLIC_SOROBAN_RPC_URL=https://soroban-testnet.stellar.org \
   -e NEXT_PUBLIC_CONTRACT_ID=<contract ID> \
   -e NEXT_PUBLIC_HORIZON_URL=https://horizon-testnet.stellar.org \
-  -e NEXT_PUBLIC_API_BASE_URL=https://api-staging.stardial.com \
+  -e NEXT_PUBLIC_API_BASE_URL=https://api-staging.chann-pay-Stardial.com \
   stardial-frontend
 ```
 
@@ -353,7 +353,7 @@ SOROBAN_RPC_URL=https://soroban-mainnet.stellar.org
 SOROBAN_NETWORK_PASSPHRASE=Public Global Stellar Network ; September 2015
 HORIZON_URL=https://horizon.stellar.org
 CONTRACT_ID=<mainnet contract ID>
-CORS_ORIGIN=https://app.stardial.com
+CORS_ORIGIN=https://app.chann-pay-Stardial.com
 LOG_LEVEL=info
 ```
 
@@ -364,7 +364,7 @@ NEXT_PUBLIC_STELLAR_NETWORK=mainnet
 NEXT_PUBLIC_SOROBAN_RPC_URL=https://soroban-mainnet.stellar.org
 NEXT_PUBLIC_CONTRACT_ID=<mainnet contract ID>
 NEXT_PUBLIC_HORIZON_URL=https://horizon.stellar.org
-NEXT_PUBLIC_API_BASE_URL=https://api.stardial.com
+NEXT_PUBLIC_API_BASE_URL=https://api.chann-pay-Stardial.com
 ```
 
 ### Step 3 — DB migrations
@@ -417,7 +417,7 @@ curl -s https://<backend-url>/health | jq .
 # Expected: { "status": "ok" }
 
 curl -s https://<backend-url>/ | jq .
-# Expected: { "name": "Stardial API", "status": "ok", "version": "0.1.0" }
+# Expected: { "name": "chann-pay-Stardial API", "status": "ok", "version": "0.1.0" }
 ```
 
 ### Database connectivity

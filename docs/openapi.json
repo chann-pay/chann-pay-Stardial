@@ -920,7 +920,7 @@
   },
   "info": {
     "description": "Premium royalty management API on Stellar network.",
-    "title": "Stardial API",
+    "title": "chann-pay-Stardial API",
     "version": "0.1.0"
   },
   "openapi": "3.0.0",

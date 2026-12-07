@@ -2,9 +2,9 @@
 name = "stardial-contracts"
 version = "0.1.0"
 edition = "2021"
-description = "Soroban smart contracts for Stardial â€” royalty splitting on Stellar"
+description = "Soroban smart contracts for chann-pay-Stardial â€” royalty splitting on Stellar"
 license = "MIT"
-repository = "https://github.com/Split-Naira/Stardial"
+repository = "https://github.com/chann-pay/chann-pay-Stardial"
 
 [lib]
 crate-type = ["cdylib", "rlib"]

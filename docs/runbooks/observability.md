@@ -169,7 +169,7 @@ The listener's 10,000-ledger catch-up cap remains a safety guard, not an SLO:
 if it is hit, investigate the outage window because older events may need a
 targeted backfill.
 
-Contract-level telemetry is also available through on-chain event topics emitted by the Stardial contract. Analytics consumers should combine backend metrics with contract event streams for richer Insights.
+Contract-level telemetry is also available through on-chain event topics emitted by the chann-pay-Stardial contract. Analytics consumers should combine backend metrics with contract event streams for richer Insights.
 
 Scrape from internal network only; do not expose publicly without auth.
 

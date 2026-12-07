@@ -19,7 +19,7 @@ services:
       retries: 5
       start_period: 10s
     networks:
-      - stardial
+      - chann-pay-Stardial
 
   backend:
     build:
@@ -50,7 +50,7 @@ services:
       retries: 3
       start_period: 10s
     networks:
-      - stardial
+      - chann-pay-Stardial
     restart: unless-stopped
 
   frontend:
@@ -82,7 +82,7 @@ services:
       retries: 3
       start_period: 15s
     networks:
-      - stardial
+      - chann-pay-Stardial
     restart: unless-stopped
 
 volumes:
@@ -90,5 +90,5 @@ volumes:
     driver: local
 
 networks:
-  stardial:
+  chann-pay-Stardial:
     driver: bridge

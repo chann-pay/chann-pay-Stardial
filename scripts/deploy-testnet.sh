@@ -1,5 +1,5 @@
 #!/bin/bash
-# Deploy Stardial Soroban contract to Stellar testnet.
+# Deploy chann-pay-Stardial Soroban contract to Stellar testnet.
 # Usage: ./scripts/deploy-testnet.sh [SECRET_KEY]
 #
 # Prerequisites:
@@ -147,7 +147,7 @@ EOF
 log "Deployment registry -> contracts/deployments.json"
 
 log ""
-log "Done. Stardial contract live on testnet."
+log "Done. chann-pay-Stardial contract live on testnet."
 log "  Contract ID : $CONTRACT_ID"
 log "  Network     : $NETWORK"
 log "  WASM hash   : $WASM_HASH"

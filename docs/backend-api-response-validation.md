@@ -1,6 +1,6 @@
 # Backend API Response Validation Architecture
 
-This document describes response schema validation in Stardial, specifically covering privileged admin routes, ops diagnostics, audit context metadata, and intentionally unvalidated streaming endpoints.
+This document describes response schema validation in chann-pay-Stardial, specifically covering privileged admin routes, ops diagnostics, audit context metadata, and intentionally unvalidated streaming endpoints.
 
 ---
 

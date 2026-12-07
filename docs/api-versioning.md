@@ -1,6 +1,6 @@
 # API Versioning & Deprecation Policy
 
-This document defines how the Stardial backend API is versioned, how clients
+This document defines how the chann-pay-Stardial backend API is versioned, how clients
 select and verify an API version, and how breaking changes and deprecations are
 communicated and rolled out.
 

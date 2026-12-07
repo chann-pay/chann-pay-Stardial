@@ -6,7 +6,7 @@
 > **Related:** [`audit-log-retention.md`](../audit-log-retention.md), [`runbooks/rollback-guide.md`](../../runbooks/rollback-guide.md), [`runbooks/incident-management.md`](./incident-management.md), [`runbooks/observability.md`](./observability.md)
 
 This runbook gives operators a concrete, drill-tested procedure for backing up
-the Stardial Postgres database, restoring it without losing audit log or
+the chann-pay-Stardial Postgres database, restoring it without losing audit log or
 transaction history, and verifying the result before traffic is routed
 back. **Treat this as the authoritative procedure** for any environment
 (dev, staging, or production) — ad-hoc `pg_dump` runs are not a substitute.
@@ -57,7 +57,7 @@ in-flight writes are not interrupted. Save the dump to durable blob
 storage (S3/GCS) and to a secure local copy.
 
 ```bash
-DUMP_PATH=/var/backups/stardial/$(date -u +%Y%m%dT%H%M%SZ).dump
+DUMP_PATH=/var/chann-pay/chann-pay-Stardial/$(date -u +%Y%m%dT%H%M%SZ).dump
 pg_dump \
   --dbname="$DATABASE_URL" \
   --format=custom \
@@ -89,10 +89,10 @@ md5sum "$DUMP_PATH".gpg | tee "$DUMP_PATH".gpg.md5
 #!/usr/bin/env bash
 # /usr/local/bin/stardial-nightly-pgdump.sh
 set -euo pipefail
-DUMP_PATH=/var/backups/stardial/$(date -u +%Y%m%dT%H%M%SZ).dump
+DUMP_PATH=/var/chann-pay/chann-pay-Stardial/$(date -u +%Y%m%dT%H%M%SZ).dump
 pg_dump "$DATABASE_URL" --format=custom --no-owner --no-privileges \
   --single-transaction --file="$DUMP_PATH"
-gpg --batch --yes --passphrase-file /etc/stardial/dump-passphrase \
+gpg --batch --yes --passphrase-file /chann-pay/chann-pay-Stardial/dump-passphrase \
   --symmetric --cipher-algo AES256 "$DUMP_PATH"
 rm "$DUMP_PATH"
 aws s3 cp "$DUMP_PATH".gpg "s3://stardial-backups/$(date -u +%Y/%m/%d)/"
@@ -110,7 +110,7 @@ aws s3 cp "$DUMP_PATH".gpg "s3://stardial-backups/$(date -u +%Y/%m/%d)/"
 # Example: spin up an empty Postgres 16 container
 docker run --rm --detach \
   --name stardial-restore-drill \
-  -e POSTGRES_USER=stardial -e POSTGRES_PASSWORD=stardial \
+  -e POSTGRES_USER=chann-pay-Stardial -e POSTGRES_PASSWORD=chann-pay-Stardial \
   -e POSTGRES_DB=stardial_drill \
   -p 5433:5432 \
   postgres:16
@@ -119,13 +119,13 @@ docker run --rm --detach \
 ### 3.2 Decrypt and restore
 
 ```bash
-DUMP_GPG=/var/backups/stardial/chosen.dump.gpg
+DUMP_GPG=/var/chann-pay/chann-pay-Stardial/chosen.dump.gpg
 DUMP_PATH=/tmp/stardial-restore.dump
-gpg --batch --yes --passphrase-file /etc/stardial/dump-passphrase \
+gpg --batch --yes --passphrase-file /chann-pay/chann-pay-Stardial/dump-passphrase \
   --decrypt "$DUMP_GPG" > "$DUMP_PATH"
 
 pg_restore \
-  --dbname=postgresql://stardial:stardial@localhost:5433/stardial_drill \
+  --dbname=postgresql://chann-pay-Stardial:chann-pay-Stardial@localhost:5433/stardial_drill \
   --no-owner --no-privileges \
   --single-transaction \
   --verbose \
@@ -204,7 +204,7 @@ curl -fsS "$BACKEND_BASE/transactions/history?limit=5" # expect prior records
 ## 4. Audit log & transaction record handling
 
 Audit logs and transaction records **must be preserved across any
-restore**. The Stardial operational model treats them as compliance
+restore**. The chann-pay-Stardial operational model treats them as compliance
 artefacts with a defined retention policy
 (see [`audit-log-retention.md`](../audit-log-retention.md)).
 
@@ -256,23 +256,23 @@ worse state:
 # Snapshot the live DB before any risky change
 pg_dump "$DATABASE_URL" --format=custom --no-owner --no-privileges \
   --single-transaction --verbose \
-  --file=/var/backups/stardial/$(date -u +%Y%m%dT%H%M%SZ).dump
+  --file=/var/chann-pay/chann-pay-Stardial/$(date -u +%Y%m%dT%H%M%SZ).dump
 
 # Encrypted upload
 gpg --symmetric --cipher-algo AES256 \
-  /var/backups/stardial/<stamp>.dump
+  /var/chann-pay/chann-pay-Stardial/<stamp>.dump
 
 # Verify a dump
-gpg --decrypt /var/backups/stardial/<stamp>.dump.gpg > /tmp/check.dump
+gpg --decrypt /var/chann-pay/chann-pay-Stardial/<stamp>.dump.gpg > /tmp/check.dump
 pg_restore --list /tmp/check.dump | head -50
 
 # Restore into a disposable DB
 createdb -h localhost -p 5433 stardial_drill
-pg_restore --dbname=postgresql://stardial:stardial@localhost:5433/stardial_drill \
+pg_restore --dbname=postgresql://chann-pay-Stardial:chann-pay-Stardial@localhost:5433/stardial_drill \
   --no-owner --no-privileges --single-transaction /tmp/check.dump
 
 # Verify
-psql postgresql://stardial:stardial@localhost:5433/stardial_drill \
+psql postgresql://chann-pay-Stardial:chann-pay-Stardial@localhost:5433/stardial_drill \
   -c "SELECT COUNT(*) FROM users; SELECT COUNT(*) FROM splits;"
 ```
 

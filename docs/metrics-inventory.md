@@ -3,7 +3,7 @@
 > Last updated: 2026-07-27
 > Part of the production readiness observability stack. Linked from `docs/runbooks/observability.md`.
 
-This document inventories every metric exposed by the Stardial backend, plus the key signals that teams should monitor but are not yet instrumented. Each row maps a metric to its owner, alert threshold, and the dashboard panel where it should appear.
+This document inventories every metric exposed by the chann-pay-Stardial backend, plus the key signals that teams should monitor but are not yet instrumented. Each row maps a metric to its owner, alert threshold, and the dashboard panel where it should appear.
 
 ---
 

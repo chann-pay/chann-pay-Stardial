@@ -1,7 +1,7 @@
 # CI/CD Compliance - Wave 5
 
 ## Objective
-Deliver production-grade CI/CD compliance improvements for Stardial.
+Deliver production-grade CI/CD compliance improvements for chann-pay-Stardial.
 
 ## Implementation Plan
 

@@ -8,7 +8,7 @@
 
 ## Executive Summary
 
-Wave 5 delivers production-grade improvements across contracts, backend, and CI/CD to accelerate deployment readiness for Stardial. All critical gaps identified in the audit have been resolved, workflows are validated, and operational documentation is complete.
+Wave 5 delivers production-grade improvements across contracts, backend, and CI/CD to accelerate deployment readiness for chann-pay-Stardial. All critical gaps identified in the audit have been resolved, workflows are validated, and operational documentation is complete.
 
 ### Key Achievements
 
@@ -140,14 +140,14 @@ npm run build -w backend
 **Postgres Service** (for backend tests)
 - Version: PostgreSQL 16
 - Database: `stardial_ci`
-- Credentials: `stardial:stardial`
+- Credentials: `chann-pay-Stardial:chann-pay-Stardial`
 - Health check: 10s interval, 5s timeout, 5 retries
 
 **Test Environment Variables**
 ```bash
 CI=true
 NODE_ENV=test
-DATABASE_URL=postgresql://stardial:stardial@localhost:5432/stardial_ci
+DATABASE_URL=postgresql://chann-pay-Stardial:chann-pay-Stardial@localhost:5432/stardial_ci
 HORIZON_URL=https://horizon-testnet.stellar.org
 SOROBAN_RPC_URL=https://soroban-testnet.stellar.org
 SOROBAN_NETWORK_PASSPHRASE=Test SDF Network ; September 2015
